@@ -1,0 +1,3 @@
+Cada Input Action con su función y su tecla (Q, E, Espacio, R). También he añadido los controles del personaje.
+He añadido dos tablas, una de la bola y otra de NewPhysicalMaterial, con los valores finales que hay ahora en el proyecto. Añadí una tabla extra con el substepping, los flippers, la fuerza del lanzador y los kickers. También distintos y varios maquinas arcade para decorar el escenario. También añadí el sistema de movimiento que no estaba en el molde base. 
+El marcador de puntos, los 100 puntos por cada kicker, el reinicio completo y que el lanzador solo dispare con la bola en su carril.
